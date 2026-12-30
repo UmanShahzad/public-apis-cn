@@ -1179,6 +1179,7 @@ API | 描述 | 认证Auth | 支持HTTPS | 跨域CORS
 | [US ZipCode](https://www.smarty.com/docs/cloud/us-zipcode-api) | 验证和追加任何美国邮政编码的数据 | `apiKey` | Yes | Yes |
 | [Utah AGRC](https://api.mapserv.utah.gov) | 用于地理编码犹他州地址的犹他州网络API | `apiKey` | Yes | Unknown |
 | [ViaCep](https://viacep.com.br) | 巴西RESTful邮政编码API | No | Yes | Unknown |
+| [VPNDetection](https://docs.vpndetection.io/api?utm_source=public-apis-cn&utm_medium=referral&utm_campaign=listing) | 🆓 查询 IP 地址是否为 VPN、代理、Tor 或机房 IP，注册即可获得免费密钥 | `apiKey` | Yes | Yes |
 | [What3Words](https://what3words.com) | 三个词作为全球范围内令人难忘且独特的坐标 | `apiKey` | Yes | Unknown |
 | [Yandex.Maps Geocoder](https://yandex.com/dev/maps/geocoder) | 使用地理编码从地址获取对象的坐标 | `apiKey` | Yes | Unknown |
 | [ZipCodeAPI](https://www.zipcodeapi.com) | 美国邮政编码距离、半径和位置API | `apiKey` | Yes | Unknown |
